@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* globals.css */
+:root {
+  --grid-columns: 12;
+  --grid-gutter: 16px;
+  --grid-row-height: 8px; /* 1 grid row in pixels */
+}
